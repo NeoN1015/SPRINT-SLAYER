@@ -1,0 +1,7 @@
+{
+  "name": "sprint-slayer-database-tests",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test-rules.mjs" },
+  "devDependencies": { "@electric-sql/pglite": "0.6.4" }
+}

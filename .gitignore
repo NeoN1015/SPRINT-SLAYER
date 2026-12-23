@@ -1,0 +1,12 @@
+# Your signing key. Never upload it.
+android/signing/
+*.jks
+password.txt
+
+# Built apps. Attach these to a GitHub Release instead.
+*.apk
+*.exe
+*.idsig
+windows/app.res
+
+node_modules/
