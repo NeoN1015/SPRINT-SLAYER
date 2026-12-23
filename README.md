@@ -3,7 +3,7 @@
 A Scrum board where every sprint is a boss fight. Plan your tasks, start a sprint, and every task you finish hits the
 boss. For one person or a small team, on Windows, Android and the web, all in sync.
 
-### [▶ Try the live demo](https://neon1015.github.io/sprint-slayer/)
+### [▶ Try the live demo](https://neon1015.github.io/SPRINT-SLAYER/)
 
 No account needed. It opens with sample tasks, and your changes stay in your browser.
 
