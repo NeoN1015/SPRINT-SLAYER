@@ -74,18 +74,6 @@ The first Android build makes a signing key in `android/signing`. Back it up and
 | `android/` | Android screen and build script |
 | `docs/` | Documentation and images |
 
-## Put the live demo online
-
-In this repository on GitHub, open **Settings > Pages**, choose **Deploy from a branch**, pick **main** and **/ (root)**,
-then press **Save**. The root `index.html` opens the app in demo mode (`app/index.html?demo`), which never connects to
-a database. The sample tasks are in `app/demo.js`.
-
-## Test
-
-```bash
-cd database && npm install && npm test
-```
-
 ## Built with
 
 [Supabase](https://supabase.com), [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/),
